@@ -1,23 +1,46 @@
-# Portfolio — Bastian Elouard (BTS SIO SLAM)
+# Portfolio — Bastian Elouard
 
-Mini-portfolio statique 100 % autonome (HTML / CSS / JS vanilla), assorti au CV PDF et prêt à être publié gratuitement sur **GitHub Pages**.
+Portfolio personnel présentant mon parcours, mes compétences et mes projets techniques en **BTS SIO – Option SLAM** (Lycée Jules Ferry, Conflans-Sainte-Honorine).
 
-## Contenu du dossier
-- `index.html` — Page principale sémantique
-- `styles.css` — Design moderne responsive avec mode clair / sombre
-- `script.js` — Bascule de thème, menu mobile, filtres de projets, copie d'e-mail en 1 clic
-- `assets/photo.jpg` — Portrait intégré et recadré proprement
-- `assets/CV_Bastian_Elouard.pdf` — CV téléchargeable directement depuis le site
+🌐 **Site en ligne :** [bastian-elouard.github.io/portfolio](https://bastian-elouard.github.io/portfolio/)
 
-## Publier gratuitement sur GitHub Pages (3 minutes)
-1. Connecte-toi sur [github.com](https://github.com) et crée un nouveau dépôt **public** nommé, par exemple, `portfolio` (ou `<ton-pseudo>.github.io`).
-2. Clique sur **uploading an existing file** et glisse **tout le contenu** du dossier `portfolio/` (`index.html`, `styles.css`, `script.js` et le dossier `assets/`).
-3. Valide avec **Commit changes**.
-4. Va dans **Settings → Pages**.
-5. Sous *Build and deployment → Source*, choisis **Deploy from a branch**, sélectionne `main` et `/ (root)`, puis clique sur **Save**.
-6. Après 1 à 2 minutes, ton portfolio est en ligne à l'adresse :
-   - `https://<ton-pseudo>.github.io/portfolio/` (ou `https://<ton-pseudo>.github.io/` si le dépôt porte ton pseudo).
+---
 
-## Pense-bête
-- Si tu mets à jour ton CV plus tard, remplace simplement `assets/CV_Bastian_Elouard.pdf`.
-- Une fois en ligne, envoie-moi l'URL : on pourra l'ajouter directement en lien cliquable sur ton CV PDF et dans ton profil LinkedIn !
+## Recherche de stage
+
+- **Période :** du **18 mai au 25 juin 2027** (6 semaines · 29 jours ouvrés · < 308 h, sans gratification obligatoire)
+- **Domaines visés :** développement web, applicatif, bases de données et IA appliquée
+- **Mobilité :** Conflans-Sainte-Honorine (78) · Permis B · transports en commun en Île-de-France
+
+---
+
+## Fonctionnalités & stack
+
+- **Technologies :** HTML5, CSS3, JavaScript vanilla (aucun framework ni dépendance lourde)
+- **Interface :** responsive mobile / desktop, mode clair / sombre persistant
+- **Navigation :** filtrage dynamique des projets techniques par catégorie
+- **Accès rapide :** copie de l'adresse e-mail en un clic et téléchargement direct du CV PDF
+
+---
+
+## Structure du dépôt
+
+```text
+portfolio/
+├── index.html                    # Page principale sémantique
+├── styles.css                    # Design responsive (thèmes clair et sombre)
+├── script.js                     # Interactions (thème, menu mobile, filtres, copie e-mail)
+├── assets/
+│   ├── photo.jpg                 # Portrait
+│   └── CV_Bastian_Elouard.pdf    # CV au format PDF (1 page A4)
+└── README.md
+```
+
+---
+
+## Liens & contact
+
+- **Portfolio :** [https://bastian-elouard.github.io/portfolio/](https://bastian-elouard.github.io/portfolio/)
+- **LinkedIn :** [https://www.linkedin.com/in/bastian-elouard/](https://www.linkedin.com/in/bastian-elouard/)
+- **GitHub :** [https://github.com/bastian-elouard](https://github.com/bastian-elouard)
+- **E-mail :** [bastian.elouard.pro@gmail.com](mailto:bastian.elouard.pro@gmail.com)
